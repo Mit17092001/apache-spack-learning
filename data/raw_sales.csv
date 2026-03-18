@@ -1,0 +1,1001 @@
+transaction_id,date,product,amount,city
+TXN_0000,2026-02-18,Smartphone,750.03,Houston
+TXN_0001,2026-02-15,Laptop,714.61,Chicago
+TXN_0002,2026-02-17,Headphones,776.13,Houston
+TXN_0003,2026-02-21,Tablet,1257.21,Phoenix
+TXN_0004,2026-03-05,Monitor,1298.18,Chicago
+TXN_0005,2026-02-15,Tablet,715.58,Houston
+TXN_0006,2026-02-20,Tablet,734.08,New York
+TXN_0007,2026-03-04,Monitor,1103.02,Chicago
+TXN_0008,2026-03-03,Smartphone,648.49,Chicago
+TXN_0009,2026-02-22,Headphones,1132.07,Houston
+TXN_0010,2026-02-11,Smartphone,612.84,Chicago
+TXN_0011,2026-02-22,Monitor,1013.89,Phoenix
+TXN_0012,2026-02-28,Headphones,586.37,Los Angeles
+TXN_0013,2026-03-08,Smartphone,1238.66,Chicago
+TXN_0014,2026-03-12,Laptop,1291.08,Houston
+TXN_0015,2026-02-16,Smartphone,1433.87,Los Angeles
+TXN_0016,2026-02-20,Smartphone,1184.51,Chicago
+TXN_0017,2026-03-01,Laptop,1417.5,Chicago
+TXN_0018,2026-02-26,Monitor,248.29,Chicago
+TXN_0019,2026-02-18,Headphones,701.14,Chicago
+TXN_0020,2026-03-03,Tablet,713.9,Los Angeles
+TXN_0021,2026-02-10,Headphones,913.17,Los Angeles
+TXN_0022,2026-03-07,Monitor,619.62,Phoenix
+TXN_0023,2026-02-26,Smartphone,726.64,New York
+TXN_0024,2026-03-08,Monitor,649.54,New York
+TXN_0025,2026-02-17,Laptop,55.89,New York
+TXN_0026,2026-02-15,Smartphone,214.71,Los Angeles
+TXN_0027,2026-02-26,Headphones,1385.3,Houston
+TXN_0028,2026-03-11,Tablet,915.36,New York
+TXN_0029,2026-02-27,Smartphone,428.76,Chicago
+TXN_0030,2026-03-01,Smartphone,913.16,Phoenix
+TXN_0031,2026-02-22,Laptop,984.17,Phoenix
+TXN_0032,2026-02-21,Laptop,361.27,Houston
+TXN_0033,2026-02-13,Laptop,430.46,Los Angeles
+TXN_0034,2026-02-10,Laptop,1053.32,New York
+TXN_0035,2026-03-02,Smartphone,616.82,Chicago
+TXN_0036,2026-02-18,Monitor,111.06,Los Angeles
+TXN_0037,2026-03-08,Monitor,664.5,Los Angeles
+TXN_0038,2026-02-27,Tablet,1365.85,New York
+TXN_0039,2026-02-27,Monitor,153.68,Los Angeles
+TXN_0040,2026-02-16,Monitor,332.5,Houston
+TXN_0041,2026-03-08,Monitor,1085.16,Houston
+TXN_0042,2026-03-07,Headphones,1246.34,New York
+TXN_0043,2026-02-12,Monitor,194.3,Phoenix
+TXN_0044,2026-02-13,Monitor,723.51,Houston
+TXN_0045,2026-02-25,Headphones,1028.24,Los Angeles
+TXN_0046,2026-02-26,Headphones,716.78,Chicago
+TXN_0047,2026-02-19,Smartphone,930.47,Phoenix
+TXN_0048,2026-03-03,Headphones,324.01,Houston
+TXN_0049,2026-02-22,Headphones,699.94,Los Angeles
+TXN_0050,2026-03-03,Tablet,1404.92,New York
+TXN_0051,2026-03-05,Monitor,779.2,Los Angeles
+TXN_0052,2026-02-27,Tablet,777.25,Los Angeles
+TXN_0053,2026-02-28,Headphones,1165.77,New York
+TXN_0054,2026-02-26,Tablet,420.42,Los Angeles
+TXN_0055,2026-03-11,Monitor,993.64,Phoenix
+TXN_0056,2026-03-03,Smartphone,1304.82,Phoenix
+TXN_0057,2026-02-15,Smartphone,1219.95,Los Angeles
+TXN_0058,2026-03-02,Laptop,1097.71,Phoenix
+TXN_0059,2026-02-23,Headphones,250.75,Houston
+TXN_0060,2026-02-25,Laptop,226.91,Houston
+TXN_0061,2026-02-21,Headphones,1168.05,Los Angeles
+TXN_0062,2026-02-19,Headphones,1246.29,New York
+TXN_0063,2026-03-06,Laptop,880.86,Los Angeles
+TXN_0064,2026-03-05,Tablet,364.61,Chicago
+TXN_0065,2026-03-03,Laptop,154.41,Chicago
+TXN_0066,2026-03-01,Tablet,1094.03,New York
+TXN_0067,2026-02-12,Headphones,1360.45,Los Angeles
+TXN_0068,2026-02-18,Laptop,921.49,New York
+TXN_0069,2026-02-27,Smartphone,430.47,Houston
+TXN_0070,2026-03-11,Smartphone,376.92,Houston
+TXN_0071,2026-02-13,Headphones,657.96,Chicago
+TXN_0072,2026-02-12,Laptop,584.89,Los Angeles
+TXN_0073,2026-02-27,Smartphone,1131.06,Los Angeles
+TXN_0074,2026-02-24,Laptop,1151.48,Houston
+TXN_0075,2026-02-24,Tablet,605.91,Phoenix
+TXN_0076,2026-03-08,Monitor,126.14,Los Angeles
+TXN_0077,2026-02-27,Headphones,1200.42,Chicago
+TXN_0078,2026-02-15,Headphones,885.32,Phoenix
+TXN_0079,2026-02-16,Laptop,904.38,Houston
+TXN_0080,2026-02-10,Monitor,81.34,Phoenix
+TXN_0081,2026-03-12,Smartphone,1099.72,Chicago
+TXN_0082,2026-02-15,Headphones,1427.49,Phoenix
+TXN_0083,2026-03-03,Tablet,895.5,Phoenix
+TXN_0084,2026-03-02,Tablet,218.74,Los Angeles
+TXN_0085,2026-02-14,Laptop,1181.64,Phoenix
+TXN_0086,2026-02-25,Tablet,355.48,Los Angeles
+TXN_0087,2026-03-03,Headphones,1462.85,New York
+TXN_0088,2026-02-11,Headphones,223.81,Los Angeles
+TXN_0089,2026-03-09,Smartphone,157.89,Los Angeles
+TXN_0090,2026-03-03,Smartphone,520.98,New York
+TXN_0091,2026-03-09,Headphones,1316.17,New York
+TXN_0092,2026-02-22,Headphones,578.46,Los Angeles
+TXN_0093,2026-03-05,Smartphone,1265.07,Los Angeles
+TXN_0094,2026-03-04,Smartphone,1243.93,New York
+TXN_0095,2026-02-16,Smartphone,196.5,Chicago
+TXN_0096,2026-02-28,Tablet,348.9,Los Angeles
+TXN_0097,2026-03-02,Tablet,890.25,Los Angeles
+TXN_0098,2026-03-07,Smartphone,744.85,Houston
+TXN_0099,2026-03-01,Monitor,1355.36,Chicago
+TXN_0100,2026-03-08,Headphones,833.05,New York
+TXN_0101,2026-03-07,Smartphone,1459.96,Houston
+TXN_0102,2026-02-26,Headphones,477.67,Houston
+TXN_0103,2026-02-13,Tablet,427.64,New York
+TXN_0104,2026-02-22,Laptop,61.97,New York
+TXN_0105,2026-02-20,Tablet,1349.46,Houston
+TXN_0106,2026-03-03,Headphones,1179.96,Phoenix
+TXN_0107,2026-02-28,Smartphone,1340.38,Los Angeles
+TXN_0108,2026-03-05,Laptop,1220.39,New York
+TXN_0109,2026-03-11,Laptop,910.81,Chicago
+TXN_0110,2026-03-04,Smartphone,1246.26,Chicago
+TXN_0111,2026-03-06,Headphones,589.07,Chicago
+TXN_0112,2026-02-20,Monitor,1173.6,Los Angeles
+TXN_0113,2026-02-24,Monitor,287.58,Phoenix
+TXN_0114,2026-03-08,Laptop,488.5,Phoenix
+TXN_0115,2026-02-23,Tablet,465.75,Chicago
+TXN_0116,2026-02-24,Monitor,784.97,Houston
+TXN_0117,2026-03-01,Monitor,1253.97,Phoenix
+TXN_0118,2026-02-27,Monitor,860.85,New York
+TXN_0119,2026-03-04,Headphones,855.49,Los Angeles
+TXN_0120,2026-03-07,Tablet,1313.04,Houston
+TXN_0121,2026-02-25,Smartphone,212.57,Houston
+TXN_0122,2026-02-18,Tablet,1211.62,Houston
+TXN_0123,2026-03-06,Laptop,275.95,New York
+TXN_0124,2026-03-01,Monitor,1397.5,Los Angeles
+TXN_0125,2026-02-24,Tablet,750.69,Chicago
+TXN_0126,2026-02-15,Tablet,526.45,Chicago
+TXN_0127,2026-03-10,Tablet,124.5,Houston
+TXN_0128,2026-02-21,Tablet,1377.52,Los Angeles
+TXN_0129,2026-03-05,Monitor,1479.55,Chicago
+TXN_0130,2026-02-20,Headphones,1344.31,Los Angeles
+TXN_0131,2026-03-10,Monitor,186.1,Houston
+TXN_0132,2026-02-14,Monitor,1179.68,New York
+TXN_0133,2026-02-13,Monitor,1334.16,Chicago
+TXN_0134,2026-03-10,Laptop,203.04,Houston
+TXN_0135,2026-02-18,Laptop,983.27,New York
+TXN_0136,2026-02-16,Smartphone,211.31,Chicago
+TXN_0137,2026-03-06,Tablet,948.75,Phoenix
+TXN_0138,2026-02-15,Laptop,1118.44,Houston
+TXN_0139,2026-02-27,Tablet,389.46,New York
+TXN_0140,2026-02-10,Monitor,801.64,Los Angeles
+TXN_0141,2026-03-01,Laptop,1253.23,New York
+TXN_0142,2026-02-14,Laptop,1265.78,Phoenix
+TXN_0143,2026-03-09,Smartphone,215.65,Los Angeles
+TXN_0144,2026-02-18,Headphones,1289.44,Houston
+TXN_0145,2026-02-15,Monitor,1177.49,Chicago
+TXN_0146,2026-03-07,Laptop,1312.89,Houston
+TXN_0147,2026-02-16,Tablet,172.74,Los Angeles
+TXN_0148,2026-03-12,Monitor,477.97,Phoenix
+TXN_0149,2026-03-01,Headphones,50.21,Houston
+TXN_0150,2026-03-01,Smartphone,1318.64,Houston
+TXN_0151,2026-03-08,Headphones,739.2,Los Angeles
+TXN_0152,2026-03-09,Headphones,162.48,New York
+TXN_0153,2026-02-26,Tablet,1082.25,Houston
+TXN_0154,2026-03-08,Tablet,1440.41,Phoenix
+TXN_0155,2026-02-15,Laptop,468.42,Phoenix
+TXN_0156,2026-03-05,Headphones,364.96,Phoenix
+TXN_0157,2026-03-08,Headphones,912.11,Houston
+TXN_0158,2026-03-06,Smartphone,1298.82,Phoenix
+TXN_0159,2026-02-12,Headphones,723.88,Chicago
+TXN_0160,2026-03-05,Headphones,590.05,Chicago
+TXN_0161,2026-02-20,Smartphone,65.2,New York
+TXN_0162,2026-02-16,Headphones,387.01,Chicago
+TXN_0163,2026-02-24,Laptop,774.36,Phoenix
+TXN_0164,2026-03-03,Headphones,1172.47,New York
+TXN_0165,2026-02-21,Laptop,964.2,Houston
+TXN_0166,2026-02-13,Monitor,560.61,Houston
+TXN_0167,2026-02-20,Monitor,1419.63,Los Angeles
+TXN_0168,2026-03-09,Smartphone,389.36,Los Angeles
+TXN_0169,2026-02-17,Laptop,977.13,New York
+TXN_0170,2026-03-09,Laptop,1279.7,New York
+TXN_0171,2026-02-17,Monitor,466.42,Phoenix
+TXN_0172,2026-03-05,Headphones,757.81,Phoenix
+TXN_0173,2026-02-18,Laptop,365.08,Chicago
+TXN_0174,2026-03-07,Headphones,1434.66,Houston
+TXN_0175,2026-03-04,Tablet,1110.49,Phoenix
+TXN_0176,2026-02-23,Laptop,302.14,Phoenix
+TXN_0177,2026-02-25,Headphones,646.03,New York
+TXN_0178,2026-03-12,Headphones,513.65,Los Angeles
+TXN_0179,2026-03-07,Monitor,279.93,Phoenix
+TXN_0180,2026-03-10,Laptop,1273.1,Los Angeles
+TXN_0181,2026-02-19,Laptop,773.96,Los Angeles
+TXN_0182,2026-03-10,Tablet,955.06,New York
+TXN_0183,2026-02-14,Laptop,1204.57,Los Angeles
+TXN_0184,2026-02-17,Monitor,1255.84,Phoenix
+TXN_0185,2026-02-10,Laptop,1050.52,Phoenix
+TXN_0186,2026-02-10,Laptop,1444.6,Houston
+TXN_0187,2026-02-11,Smartphone,1287.44,Los Angeles
+TXN_0188,2026-02-20,Laptop,371.25,Houston
+TXN_0189,2026-02-16,Tablet,1130.94,Houston
+TXN_0190,2026-02-10,Headphones,1464.54,New York
+TXN_0191,2026-02-25,Smartphone,181.26,Chicago
+TXN_0192,2026-03-03,Tablet,449.82,Phoenix
+TXN_0193,2026-02-13,Smartphone,916.19,Los Angeles
+TXN_0194,2026-02-13,Tablet,201.75,Los Angeles
+TXN_0195,2026-02-24,Headphones,1042.22,Los Angeles
+TXN_0196,2026-02-17,Laptop,834.7,Chicago
+TXN_0197,2026-03-11,Headphones,941.56,Houston
+TXN_0198,2026-03-09,Tablet,571.75,Phoenix
+TXN_0199,2026-02-27,Monitor,1234.92,New York
+TXN_0200,2026-02-11,Monitor,485.52,Chicago
+TXN_0201,2026-02-20,Monitor,251.84,New York
+TXN_0202,2026-03-12,Tablet,218.56,Phoenix
+TXN_0203,2026-03-03,Laptop,686.27,Chicago
+TXN_0204,2026-02-13,Smartphone,808.15,Phoenix
+TXN_0205,2026-02-22,Tablet,206.49,Chicago
+TXN_0206,2026-03-08,Smartphone,546.2,Chicago
+TXN_0207,2026-03-08,Headphones,730.16,Los Angeles
+TXN_0208,2026-02-18,Headphones,1379.09,New York
+TXN_0209,2026-02-14,Laptop,1275.74,Phoenix
+TXN_0210,2026-02-22,Monitor,1023.38,Houston
+TXN_0211,2026-03-01,Headphones,414.82,Houston
+TXN_0212,2026-02-26,Laptop,1067.2,New York
+TXN_0213,2026-02-14,Headphones,498.86,Houston
+TXN_0214,2026-02-12,Monitor,1210.08,Chicago
+TXN_0215,2026-02-17,Smartphone,926.92,Los Angeles
+TXN_0216,2026-02-23,Headphones,600.38,Houston
+TXN_0217,2026-03-02,Headphones,1254.96,Los Angeles
+TXN_0218,2026-02-21,Laptop,165.36,Houston
+TXN_0219,2026-02-14,Monitor,524.23,Phoenix
+TXN_0220,2026-03-12,Laptop,750.9,Phoenix
+TXN_0221,2026-02-28,Headphones,921.16,Phoenix
+TXN_0222,2026-03-10,Tablet,414.63,Houston
+TXN_0223,2026-02-17,Laptop,1142.38,Phoenix
+TXN_0224,2026-02-13,Monitor,1251.38,Phoenix
+TXN_0225,2026-02-23,Headphones,183.31,Los Angeles
+TXN_0226,2026-03-06,Headphones,1340.82,New York
+TXN_0227,2026-02-18,Laptop,687.46,Chicago
+TXN_0228,2026-02-19,Laptop,120.99,Los Angeles
+TXN_0229,2026-02-12,Laptop,1086.5,New York
+TXN_0230,2026-02-25,Smartphone,610.37,Los Angeles
+TXN_0231,2026-03-06,Monitor,734.59,Houston
+TXN_0232,2026-02-19,Headphones,211.06,Houston
+TXN_0233,2026-02-11,Laptop,1050.5,Phoenix
+TXN_0234,2026-02-10,Monitor,949.01,Chicago
+TXN_0235,2026-03-06,Headphones,729.07,Los Angeles
+TXN_0236,2026-02-17,Smartphone,330.09,Houston
+TXN_0237,2026-02-11,Smartphone,225.9,Phoenix
+TXN_0238,2026-02-20,Tablet,170.85,Chicago
+TXN_0239,2026-02-15,Tablet,1404.97,Chicago
+TXN_0240,2026-03-04,Smartphone,315.21,Houston
+TXN_0241,2026-03-09,Smartphone,969.55,New York
+TXN_0242,2026-03-10,Laptop,628.56,Los Angeles
+TXN_0243,2026-02-13,Headphones,104.38,New York
+TXN_0244,2026-02-18,Smartphone,1137.73,Houston
+TXN_0245,2026-03-05,Laptop,650.11,Chicago
+TXN_0246,2026-03-08,Laptop,503.75,Phoenix
+TXN_0247,2026-02-12,Monitor,712.74,Los Angeles
+TXN_0248,2026-02-26,Tablet,218.83,Phoenix
+TXN_0249,2026-02-17,Smartphone,1445.37,Phoenix
+TXN_0250,2026-02-19,Smartphone,708.71,New York
+TXN_0251,2026-02-25,Tablet,736.44,Chicago
+TXN_0252,2026-03-07,Headphones,125.1,Los Angeles
+TXN_0253,2026-02-10,Tablet,832.65,Houston
+TXN_0254,2026-02-28,Tablet,1253.31,Houston
+TXN_0255,2026-03-04,Smartphone,1303.96,New York
+TXN_0256,2026-02-23,Smartphone,67.3,Chicago
+TXN_0257,2026-03-10,Smartphone,1051.19,Phoenix
+TXN_0258,2026-03-09,Tablet,1259.83,Los Angeles
+TXN_0259,2026-02-11,Smartphone,1156.68,Chicago
+TXN_0260,2026-02-27,Smartphone,707.22,New York
+TXN_0261,2026-03-11,Tablet,1175.15,Los Angeles
+TXN_0262,2026-02-17,Laptop,865.34,Houston
+TXN_0263,2026-03-10,Headphones,1353.42,New York
+TXN_0264,2026-03-03,Headphones,160.65,Chicago
+TXN_0265,2026-02-22,Headphones,429.96,New York
+TXN_0266,2026-03-10,Monitor,92.53,Phoenix
+TXN_0267,2026-03-09,Tablet,930.48,Los Angeles
+TXN_0268,2026-03-07,Headphones,88.06,Los Angeles
+TXN_0269,2026-02-19,Headphones,980.15,New York
+TXN_0270,2026-03-04,Laptop,1408.56,New York
+TXN_0271,2026-03-08,Tablet,1414.48,Los Angeles
+TXN_0272,2026-03-02,Tablet,320.78,Los Angeles
+TXN_0273,2026-02-22,Headphones,1361.29,Chicago
+TXN_0274,2026-02-14,Headphones,1480.47,Houston
+TXN_0275,2026-03-06,Tablet,1455.94,New York
+TXN_0276,2026-02-17,Monitor,326.78,Chicago
+TXN_0277,2026-02-15,Laptop,201.77,New York
+TXN_0278,2026-02-22,Smartphone,907.19,Phoenix
+TXN_0279,2026-02-16,Tablet,999.67,Chicago
+TXN_0280,2026-03-02,Smartphone,1472.3,Houston
+TXN_0281,2026-02-18,Monitor,1308.26,Los Angeles
+TXN_0282,2026-02-14,Laptop,710.76,New York
+TXN_0283,2026-02-24,Laptop,1131.8,Houston
+TXN_0284,2026-02-16,Tablet,88.23,New York
+TXN_0285,2026-03-11,Monitor,1169.52,Chicago
+TXN_0286,2026-02-24,Tablet,1233.6,Phoenix
+TXN_0287,2026-03-04,Smartphone,1147.43,Los Angeles
+TXN_0288,2026-02-22,Laptop,1135.57,Chicago
+TXN_0289,2026-02-27,Headphones,1116.81,Phoenix
+TXN_0290,2026-03-01,Laptop,1197.87,New York
+TXN_0291,2026-02-19,Monitor,150.57,Chicago
+TXN_0292,2026-03-09,Laptop,1465.99,Phoenix
+TXN_0293,2026-02-11,Laptop,344.03,Phoenix
+TXN_0294,2026-02-10,Laptop,94.85,Los Angeles
+TXN_0295,2026-02-15,Laptop,923.68,Chicago
+TXN_0296,2026-03-02,Laptop,186.02,Chicago
+TXN_0297,2026-02-26,Tablet,1355.82,Los Angeles
+TXN_0298,2026-02-20,Monitor,1262.91,Chicago
+TXN_0299,2026-03-10,Headphones,323.07,Chicago
+TXN_0300,2026-02-22,Headphones,937.32,Houston
+TXN_0301,2026-03-01,Monitor,488.51,Phoenix
+TXN_0302,2026-02-28,Tablet,932.9,Phoenix
+TXN_0303,2026-03-02,Tablet,372.56,Los Angeles
+TXN_0304,2026-02-27,Monitor,927.89,Los Angeles
+TXN_0305,2026-02-14,Monitor,670.47,Houston
+TXN_0306,2026-03-07,Headphones,997.82,Chicago
+TXN_0307,2026-03-12,Laptop,1083.75,Houston
+TXN_0308,2026-03-12,Laptop,509.29,Phoenix
+TXN_0309,2026-02-26,Monitor,322.62,Los Angeles
+TXN_0310,2026-02-24,Laptop,573.89,Los Angeles
+TXN_0311,2026-02-27,Smartphone,79.61,Los Angeles
+TXN_0312,2026-03-08,Tablet,1073.72,Chicago
+TXN_0313,2026-03-10,Laptop,88.58,Houston
+TXN_0314,2026-02-13,Monitor,583.77,Houston
+TXN_0315,2026-03-01,Monitor,919.62,Phoenix
+TXN_0316,2026-02-26,Laptop,869.7,New York
+TXN_0317,2026-03-01,Headphones,424.73,Los Angeles
+TXN_0318,2026-03-06,Smartphone,875.27,Houston
+TXN_0319,2026-03-08,Headphones,230.14,Phoenix
+TXN_0320,2026-03-09,Headphones,1408.92,Los Angeles
+TXN_0321,2026-02-27,Tablet,604.03,Houston
+TXN_0322,2026-03-11,Smartphone,684.28,Phoenix
+TXN_0323,2026-02-16,Headphones,189.81,New York
+TXN_0324,2026-03-04,Tablet,484.68,New York
+TXN_0325,2026-03-06,Tablet,1092.26,Los Angeles
+TXN_0326,2026-02-20,Smartphone,1491.87,Houston
+TXN_0327,2026-02-15,Monitor,947.13,Los Angeles
+TXN_0328,2026-02-23,Laptop,1147.7,Los Angeles
+TXN_0329,2026-03-04,Laptop,964.5,Chicago
+TXN_0330,2026-02-11,Tablet,1277.41,Chicago
+TXN_0331,2026-02-17,Monitor,1485.67,New York
+TXN_0332,2026-03-01,Headphones,1340.6,Houston
+TXN_0333,2026-02-14,Smartphone,1370.03,Houston
+TXN_0334,2026-03-08,Smartphone,1062.69,New York
+TXN_0335,2026-03-05,Smartphone,298.8,Chicago
+TXN_0336,2026-02-27,Smartphone,366.5,Phoenix
+TXN_0337,2026-02-17,Laptop,444.24,New York
+TXN_0338,2026-02-15,Laptop,498.68,Los Angeles
+TXN_0339,2026-02-16,Tablet,331.71,Los Angeles
+TXN_0340,2026-03-09,Smartphone,749.18,Los Angeles
+TXN_0341,2026-02-18,Tablet,1170.54,New York
+TXN_0342,2026-02-15,Smartphone,583.73,New York
+TXN_0343,2026-02-10,Monitor,456.06,Phoenix
+TXN_0344,2026-02-26,Headphones,1133.49,Los Angeles
+TXN_0345,2026-02-18,Laptop,663.26,New York
+TXN_0346,2026-02-13,Headphones,172.95,New York
+TXN_0347,2026-03-12,Headphones,307.08,Houston
+TXN_0348,2026-02-18,Tablet,1022.09,Chicago
+TXN_0349,2026-03-10,Smartphone,971.14,Chicago
+TXN_0350,2026-02-15,Laptop,1058.06,New York
+TXN_0351,2026-02-16,Headphones,461.68,Los Angeles
+TXN_0352,2026-02-27,Tablet,291.21,Chicago
+TXN_0353,2026-02-17,Monitor,299.38,New York
+TXN_0354,2026-03-07,Laptop,564.25,Phoenix
+TXN_0355,2026-02-12,Tablet,1421.43,Los Angeles
+TXN_0356,2026-02-24,Tablet,171.57,Phoenix
+TXN_0357,2026-02-17,Monitor,1355.0,New York
+TXN_0358,2026-02-25,Smartphone,324.88,Phoenix
+TXN_0359,2026-02-17,Smartphone,368.97,New York
+TXN_0360,2026-02-20,Tablet,1429.33,Chicago
+TXN_0361,2026-03-01,Monitor,686.4,Los Angeles
+TXN_0362,2026-02-28,Laptop,488.47,New York
+TXN_0363,2026-02-16,Smartphone,631.18,Chicago
+TXN_0364,2026-03-01,Monitor,1362.96,Phoenix
+TXN_0365,2026-03-04,Headphones,596.33,New York
+TXN_0366,2026-03-08,Headphones,444.19,Los Angeles
+TXN_0367,2026-02-23,Smartphone,1391.67,Phoenix
+TXN_0368,2026-02-25,Headphones,178.25,Houston
+TXN_0369,2026-02-17,Smartphone,833.28,Los Angeles
+TXN_0370,2026-03-01,Smartphone,63.83,New York
+TXN_0371,2026-02-27,Tablet,736.12,New York
+TXN_0372,2026-02-24,Headphones,108.06,Houston
+TXN_0373,2026-03-10,Laptop,310.5,Houston
+TXN_0374,2026-02-22,Monitor,662.78,Los Angeles
+TXN_0375,2026-03-10,Smartphone,1297.1,Phoenix
+TXN_0376,2026-03-01,Headphones,928.45,New York
+TXN_0377,2026-03-08,Smartphone,414.67,Houston
+TXN_0378,2026-03-12,Smartphone,302.62,Chicago
+TXN_0379,2026-02-22,Monitor,861.83,Phoenix
+TXN_0380,2026-03-04,Tablet,1387.34,Los Angeles
+TXN_0381,2026-02-11,Tablet,195.31,Houston
+TXN_0382,2026-02-12,Headphones,595.66,Los Angeles
+TXN_0383,2026-02-12,Tablet,1163.49,New York
+TXN_0384,2026-02-24,Laptop,995.09,Los Angeles
+TXN_0385,2026-03-11,Headphones,1304.36,Phoenix
+TXN_0386,2026-03-06,Headphones,352.05,Phoenix
+TXN_0387,2026-02-11,Monitor,314.2,Houston
+TXN_0388,2026-02-21,Monitor,719.51,Houston
+TXN_0389,2026-03-04,Laptop,1011.27,Los Angeles
+TXN_0390,2026-02-14,Monitor,463.92,New York
+TXN_0391,2026-02-23,Laptop,912.05,New York
+TXN_0392,2026-03-04,Monitor,1044.69,New York
+TXN_0393,2026-02-23,Headphones,91.08,New York
+TXN_0394,2026-02-21,Headphones,1272.8,Los Angeles
+TXN_0395,2026-02-14,Smartphone,819.58,Houston
+TXN_0396,2026-02-24,Monitor,132.9,New York
+TXN_0397,2026-02-14,Smartphone,330.98,Houston
+TXN_0398,2026-02-15,Laptop,1401.27,Los Angeles
+TXN_0399,2026-03-03,Laptop,886.16,New York
+TXN_0400,2026-02-10,Smartphone,1105.8,Phoenix
+TXN_0401,2026-03-08,Monitor,866.84,Chicago
+TXN_0402,2026-02-24,Laptop,681.28,New York
+TXN_0403,2026-02-13,Smartphone,1128.59,New York
+TXN_0404,2026-03-06,Laptop,403.28,Houston
+TXN_0405,2026-03-01,Laptop,601.03,New York
+TXN_0406,2026-03-12,Tablet,1275.12,New York
+TXN_0407,2026-02-10,Smartphone,396.35,Houston
+TXN_0408,2026-02-24,Smartphone,363.13,New York
+TXN_0409,2026-02-11,Laptop,201.58,Houston
+TXN_0410,2026-02-10,Headphones,512.76,Houston
+TXN_0411,2026-03-02,Smartphone,242.83,Phoenix
+TXN_0412,2026-02-14,Monitor,798.82,Chicago
+TXN_0413,2026-02-16,Tablet,277.99,Chicago
+TXN_0414,2026-02-28,Smartphone,143.94,Phoenix
+TXN_0415,2026-02-20,Laptop,97.3,New York
+TXN_0416,2026-02-12,Laptop,951.99,New York
+TXN_0417,2026-02-11,Laptop,302.99,Houston
+TXN_0418,2026-02-22,Laptop,1121.56,Houston
+TXN_0419,2026-03-04,Laptop,785.84,New York
+TXN_0420,2026-02-17,Headphones,635.04,Phoenix
+TXN_0421,2026-03-06,Smartphone,780.87,Houston
+TXN_0422,2026-02-20,Monitor,651.59,Phoenix
+TXN_0423,2026-02-16,Laptop,1425.4,Houston
+TXN_0424,2026-03-12,Laptop,304.7,New York
+TXN_0425,2026-02-28,Headphones,615.58,Phoenix
+TXN_0426,2026-03-03,Headphones,656.94,Los Angeles
+TXN_0427,2026-02-28,Laptop,1476.41,Chicago
+TXN_0428,2026-03-01,Tablet,185.27,Los Angeles
+TXN_0429,2026-03-10,Monitor,459.97,Los Angeles
+TXN_0430,2026-02-10,Monitor,411.95,Phoenix
+TXN_0431,2026-02-26,Laptop,662.15,Phoenix
+TXN_0432,2026-02-18,Tablet,321.49,Los Angeles
+TXN_0433,2026-03-08,Tablet,850.54,Los Angeles
+TXN_0434,2026-02-20,Smartphone,1330.15,Los Angeles
+TXN_0435,2026-03-12,Smartphone,1400.47,Chicago
+TXN_0436,2026-02-16,Tablet,1261.36,Houston
+TXN_0437,2026-03-08,Smartphone,515.85,Phoenix
+TXN_0438,2026-02-21,Laptop,1261.48,Los Angeles
+TXN_0439,2026-02-26,Smartphone,606.61,Los Angeles
+TXN_0440,2026-02-27,Headphones,435.71,Chicago
+TXN_0441,2026-03-02,Smartphone,1298.72,Houston
+TXN_0442,2026-02-11,Tablet,1070.53,Chicago
+TXN_0443,2026-03-04,Headphones,796.65,Chicago
+TXN_0444,2026-02-25,Laptop,981.86,Chicago
+TXN_0445,2026-02-28,Headphones,295.32,Phoenix
+TXN_0446,2026-03-11,Headphones,139.62,Los Angeles
+TXN_0447,2026-03-08,Monitor,1496.67,Houston
+TXN_0448,2026-02-16,Monitor,828.52,Chicago
+TXN_0449,2026-02-28,Headphones,1011.14,Houston
+TXN_0450,2026-02-17,Monitor,1409.76,Houston
+TXN_0451,2026-02-20,Laptop,424.44,New York
+TXN_0452,2026-02-23,Monitor,1064.74,New York
+TXN_0453,2026-02-28,Laptop,564.32,New York
+TXN_0454,2026-02-12,Laptop,190.35,Los Angeles
+TXN_0455,2026-02-16,Headphones,323.21,Chicago
+TXN_0456,2026-03-11,Monitor,380.02,Phoenix
+TXN_0457,2026-03-12,Headphones,607.83,Los Angeles
+TXN_0458,2026-03-08,Smartphone,1078.54,New York
+TXN_0459,2026-02-27,Laptop,1197.54,Chicago
+TXN_0460,2026-03-05,Laptop,98.22,New York
+TXN_0461,2026-03-10,Headphones,613.8,Phoenix
+TXN_0462,2026-03-07,Headphones,690.79,Chicago
+TXN_0463,2026-03-01,Tablet,254.08,Los Angeles
+TXN_0464,2026-02-26,Smartphone,1097.99,Chicago
+TXN_0465,2026-02-12,Tablet,457.52,Los Angeles
+TXN_0466,2026-02-20,Smartphone,585.8,Los Angeles
+TXN_0467,2026-02-19,Monitor,270.67,Houston
+TXN_0468,2026-03-07,Smartphone,612.81,Los Angeles
+TXN_0469,2026-02-28,Tablet,1467.8,Los Angeles
+TXN_0470,2026-03-11,Tablet,631.75,New York
+TXN_0471,2026-02-14,Smartphone,73.64,Chicago
+TXN_0472,2026-03-08,Laptop,837.34,Phoenix
+TXN_0473,2026-02-10,Monitor,1451.82,Houston
+TXN_0474,2026-02-18,Monitor,960.99,New York
+TXN_0475,2026-02-20,Headphones,1414.49,Los Angeles
+TXN_0476,2026-03-07,Smartphone,910.74,Los Angeles
+TXN_0477,2026-03-05,Tablet,75.3,Phoenix
+TXN_0478,2026-02-20,Laptop,99.24,Los Angeles
+TXN_0479,2026-02-22,Laptop,340.38,Houston
+TXN_0480,2026-02-23,Headphones,641.35,Chicago
+TXN_0481,2026-02-15,Tablet,495.06,Phoenix
+TXN_0482,2026-02-15,Tablet,1078.55,New York
+TXN_0483,2026-03-05,Headphones,394.51,Los Angeles
+TXN_0484,2026-02-16,Smartphone,228.42,Los Angeles
+TXN_0485,2026-02-27,Laptop,802.04,New York
+TXN_0486,2026-02-20,Smartphone,1237.55,Phoenix
+TXN_0487,2026-03-04,Monitor,1371.86,Chicago
+TXN_0488,2026-03-06,Monitor,745.64,New York
+TXN_0489,2026-03-07,Tablet,433.72,Los Angeles
+TXN_0490,2026-03-09,Laptop,1002.48,Los Angeles
+TXN_0491,2026-02-21,Monitor,657.26,Chicago
+TXN_0492,2026-02-28,Headphones,1215.94,New York
+TXN_0493,2026-02-18,Headphones,1167.43,New York
+TXN_0494,2026-02-23,Tablet,1404.72,Los Angeles
+TXN_0495,2026-02-22,Tablet,1463.51,Houston
+TXN_0496,2026-02-23,Monitor,375.25,Los Angeles
+TXN_0497,2026-02-12,Monitor,1047.75,Houston
+TXN_0498,2026-03-04,Smartphone,577.71,Chicago
+TXN_0499,2026-02-15,Monitor,1403.74,Houston
+TXN_0500,2026-03-05,Tablet,975.39,Los Angeles
+TXN_0501,2026-02-17,Monitor,912.88,Los Angeles
+TXN_0502,2026-02-12,Tablet,1076.11,Phoenix
+TXN_0503,2026-03-10,Laptop,817.97,Phoenix
+TXN_0504,2026-02-25,Tablet,392.55,Chicago
+TXN_0505,2026-03-06,Headphones,1247.82,Houston
+TXN_0506,2026-03-04,Smartphone,944.07,Chicago
+TXN_0507,2026-02-13,Laptop,1063.98,Houston
+TXN_0508,2026-02-22,Tablet,451.5,Los Angeles
+TXN_0509,2026-03-09,Monitor,371.8,Los Angeles
+TXN_0510,2026-02-15,Headphones,472.53,Houston
+TXN_0511,2026-02-19,Headphones,923.59,Chicago
+TXN_0512,2026-03-04,Laptop,409.33,New York
+TXN_0513,2026-02-10,Monitor,1393.72,Phoenix
+TXN_0514,2026-03-04,Smartphone,725.18,Phoenix
+TXN_0515,2026-02-28,Monitor,725.99,Chicago
+TXN_0516,2026-02-11,Laptop,933.14,Houston
+TXN_0517,2026-03-04,Laptop,281.02,Chicago
+TXN_0518,2026-03-01,Monitor,1477.7,Phoenix
+TXN_0519,2026-02-24,Headphones,326.48,Phoenix
+TXN_0520,2026-02-11,Tablet,715.7,Chicago
+TXN_0521,2026-02-10,Laptop,1166.8,New York
+TXN_0522,2026-02-11,Smartphone,220.59,Chicago
+TXN_0523,2026-02-11,Tablet,1406.94,New York
+TXN_0524,2026-03-04,Laptop,641.87,Los Angeles
+TXN_0525,2026-02-16,Monitor,377.41,Phoenix
+TXN_0526,2026-03-05,Laptop,1261.44,Chicago
+TXN_0527,2026-02-26,Laptop,1460.46,Los Angeles
+TXN_0528,2026-03-08,Smartphone,482.46,Phoenix
+TXN_0529,2026-02-15,Smartphone,597.3,New York
+TXN_0530,2026-02-26,Tablet,1469.96,Houston
+TXN_0531,2026-03-02,Smartphone,863.84,New York
+TXN_0532,2026-03-12,Smartphone,384.98,Phoenix
+TXN_0533,2026-03-05,Tablet,877.22,Chicago
+TXN_0534,2026-02-27,Laptop,502.25,New York
+TXN_0535,2026-02-24,Headphones,752.18,Houston
+TXN_0536,2026-03-08,Tablet,1374.41,Phoenix
+TXN_0537,2026-02-28,Laptop,657.05,Phoenix
+TXN_0538,2026-03-07,Monitor,806.19,Chicago
+TXN_0539,2026-02-16,Tablet,374.52,Houston
+TXN_0540,2026-03-02,Headphones,928.25,Houston
+TXN_0541,2026-02-11,Laptop,1417.49,Chicago
+TXN_0542,2026-02-20,Tablet,290.08,Los Angeles
+TXN_0543,2026-03-09,Headphones,1137.04,Chicago
+TXN_0544,2026-02-10,Laptop,1098.76,Houston
+TXN_0545,2026-02-12,Smartphone,104.66,Chicago
+TXN_0546,2026-03-06,Headphones,175.37,Phoenix
+TXN_0547,2026-02-18,Monitor,838.72,Houston
+TXN_0548,2026-03-12,Laptop,668.95,Houston
+TXN_0549,2026-02-28,Laptop,1147.68,Los Angeles
+TXN_0550,2026-02-21,Laptop,295.08,Los Angeles
+TXN_0551,2026-03-12,Laptop,318.31,Phoenix
+TXN_0552,2026-02-15,Laptop,1435.33,Phoenix
+TXN_0553,2026-02-19,Monitor,479.52,Chicago
+TXN_0554,2026-03-04,Smartphone,158.28,Houston
+TXN_0555,2026-02-25,Monitor,167.69,Phoenix
+TXN_0556,2026-02-22,Headphones,1283.62,Phoenix
+TXN_0557,2026-03-03,Smartphone,82.61,New York
+TXN_0558,2026-03-07,Monitor,801.4,Phoenix
+TXN_0559,2026-02-22,Smartphone,794.39,New York
+TXN_0560,2026-03-04,Monitor,490.6,Houston
+TXN_0561,2026-02-21,Tablet,1094.25,Phoenix
+TXN_0562,2026-02-21,Monitor,1208.17,Los Angeles
+TXN_0563,2026-02-13,Headphones,86.94,Houston
+TXN_0564,2026-03-02,Smartphone,906.39,New York
+TXN_0565,2026-02-16,Laptop,335.27,Houston
+TXN_0566,2026-02-21,Smartphone,1283.77,New York
+TXN_0567,2026-03-04,Laptop,1400.0,Los Angeles
+TXN_0568,2026-02-14,Tablet,898.58,Chicago
+TXN_0569,2026-02-20,Headphones,762.58,Phoenix
+TXN_0570,2026-02-17,Smartphone,775.13,Los Angeles
+TXN_0571,2026-02-11,Monitor,1189.1,Houston
+TXN_0572,2026-03-06,Smartphone,99.7,New York
+TXN_0573,2026-03-04,Monitor,663.93,Chicago
+TXN_0574,2026-02-21,Headphones,1050.12,Los Angeles
+TXN_0575,2026-03-07,Smartphone,749.01,Los Angeles
+TXN_0576,2026-02-18,Tablet,1481.32,Houston
+TXN_0577,2026-03-07,Laptop,1029.5,Chicago
+TXN_0578,2026-02-15,Tablet,1326.7,Phoenix
+TXN_0579,2026-02-23,Smartphone,202.91,Phoenix
+TXN_0580,2026-02-28,Tablet,715.15,Phoenix
+TXN_0581,2026-02-13,Tablet,346.65,Los Angeles
+TXN_0582,2026-02-27,Smartphone,1427.97,Phoenix
+TXN_0583,2026-02-12,Monitor,947.5,Houston
+TXN_0584,2026-03-09,Laptop,334.19,Houston
+TXN_0585,2026-03-11,Tablet,244.27,New York
+TXN_0586,2026-02-11,Laptop,408.98,Los Angeles
+TXN_0587,2026-02-23,Headphones,331.64,Phoenix
+TXN_0588,2026-03-06,Headphones,1133.68,Los Angeles
+TXN_0589,2026-02-18,Smartphone,956.73,Los Angeles
+TXN_0590,2026-03-01,Headphones,1228.7,Chicago
+TXN_0591,2026-02-12,Headphones,632.07,Chicago
+TXN_0592,2026-02-19,Tablet,754.54,Houston
+TXN_0593,2026-02-21,Smartphone,471.43,Chicago
+TXN_0594,2026-02-17,Laptop,115.52,New York
+TXN_0595,2026-02-24,Monitor,1083.74,Phoenix
+TXN_0596,2026-02-26,Smartphone,1181.63,Phoenix
+TXN_0597,2026-03-01,Monitor,830.67,Phoenix
+TXN_0598,2026-02-27,Laptop,918.72,Chicago
+TXN_0599,2026-03-02,Laptop,127.34,Los Angeles
+TXN_0600,2026-02-23,Monitor,482.3,Los Angeles
+TXN_0601,2026-02-22,Monitor,780.71,Phoenix
+TXN_0602,2026-02-15,Smartphone,424.8,Houston
+TXN_0603,2026-03-12,Laptop,1277.53,Phoenix
+TXN_0604,2026-03-03,Tablet,488.63,Phoenix
+TXN_0605,2026-03-12,Smartphone,588.13,Houston
+TXN_0606,2026-02-12,Headphones,1131.66,Houston
+TXN_0607,2026-02-23,Monitor,809.89,Chicago
+TXN_0608,2026-02-25,Tablet,1200.12,Chicago
+TXN_0609,2026-02-28,Headphones,69.37,Los Angeles
+TXN_0610,2026-02-19,Headphones,1304.24,Los Angeles
+TXN_0611,2026-02-17,Laptop,90.99,New York
+TXN_0612,2026-02-28,Smartphone,889.9,Chicago
+TXN_0613,2026-02-20,Tablet,1305.56,Phoenix
+TXN_0614,2026-02-19,Monitor,131.1,Los Angeles
+TXN_0615,2026-03-07,Laptop,990.75,Phoenix
+TXN_0616,2026-03-07,Headphones,462.1,Los Angeles
+TXN_0617,2026-03-05,Smartphone,1466.94,Phoenix
+TXN_0618,2026-02-20,Laptop,477.0,Houston
+TXN_0619,2026-03-02,Laptop,1249.8,New York
+TXN_0620,2026-02-20,Monitor,901.97,Houston
+TXN_0621,2026-03-10,Smartphone,934.58,Phoenix
+TXN_0622,2026-03-08,Headphones,254.17,Chicago
+TXN_0623,2026-03-05,Monitor,1497.25,Houston
+TXN_0624,2026-02-15,Monitor,1127.69,Phoenix
+TXN_0625,2026-02-26,Laptop,532.84,Phoenix
+TXN_0626,2026-03-12,Headphones,1019.51,Los Angeles
+TXN_0627,2026-03-11,Monitor,276.92,Chicago
+TXN_0628,2026-03-05,Monitor,1445.9,Houston
+TXN_0629,2026-03-01,Smartphone,1352.97,Phoenix
+TXN_0630,2026-03-10,Laptop,118.58,Houston
+TXN_0631,2026-02-14,Smartphone,836.13,Phoenix
+TXN_0632,2026-02-12,Laptop,1073.65,Los Angeles
+TXN_0633,2026-02-26,Headphones,445.83,Houston
+TXN_0634,2026-02-13,Tablet,617.83,Houston
+TXN_0635,2026-03-02,Monitor,97.35,Los Angeles
+TXN_0636,2026-03-06,Monitor,632.52,New York
+TXN_0637,2026-02-10,Headphones,639.84,Houston
+TXN_0638,2026-02-27,Smartphone,591.67,Chicago
+TXN_0639,2026-03-10,Monitor,558.64,New York
+TXN_0640,2026-02-25,Laptop,963.75,Chicago
+TXN_0641,2026-03-08,Tablet,1286.07,Chicago
+TXN_0642,2026-03-06,Laptop,418.19,Los Angeles
+TXN_0643,2026-03-08,Smartphone,577.9,Phoenix
+TXN_0644,2026-02-10,Tablet,742.95,Chicago
+TXN_0645,2026-02-24,Monitor,204.32,Los Angeles
+TXN_0646,2026-03-03,Monitor,786.97,Los Angeles
+TXN_0647,2026-03-05,Monitor,744.23,Los Angeles
+TXN_0648,2026-03-07,Laptop,1411.14,Phoenix
+TXN_0649,2026-03-04,Monitor,1382.06,Chicago
+TXN_0650,2026-02-26,Tablet,296.29,New York
+TXN_0651,2026-03-06,Smartphone,606.21,New York
+TXN_0652,2026-03-06,Laptop,884.95,Phoenix
+TXN_0653,2026-02-21,Smartphone,1426.4,New York
+TXN_0654,2026-02-16,Laptop,1307.94,New York
+TXN_0655,2026-02-23,Laptop,784.6,Chicago
+TXN_0656,2026-03-09,Laptop,1162.91,Los Angeles
+TXN_0657,2026-03-06,Tablet,319.03,Chicago
+TXN_0658,2026-02-27,Monitor,1109.57,Chicago
+TXN_0659,2026-03-02,Monitor,912.81,Los Angeles
+TXN_0660,2026-02-25,Smartphone,71.72,Chicago
+TXN_0661,2026-02-15,Tablet,1234.19,Houston
+TXN_0662,2026-02-18,Laptop,226.88,Chicago
+TXN_0663,2026-02-10,Headphones,288.13,New York
+TXN_0664,2026-02-14,Headphones,1291.77,Los Angeles
+TXN_0665,2026-03-06,Monitor,496.64,New York
+TXN_0666,2026-03-03,Laptop,603.01,New York
+TXN_0667,2026-03-09,Monitor,1253.02,Los Angeles
+TXN_0668,2026-02-17,Tablet,368.32,Phoenix
+TXN_0669,2026-03-06,Laptop,283.57,Los Angeles
+TXN_0670,2026-02-28,Laptop,1132.97,Houston
+TXN_0671,2026-03-12,Smartphone,562.5,New York
+TXN_0672,2026-02-19,Smartphone,301.36,Chicago
+TXN_0673,2026-02-22,Laptop,1389.61,Houston
+TXN_0674,2026-03-06,Tablet,1113.82,Los Angeles
+TXN_0675,2026-03-12,Tablet,323.27,Chicago
+TXN_0676,2026-02-16,Laptop,111.0,Houston
+TXN_0677,2026-03-11,Monitor,1247.36,Los Angeles
+TXN_0678,2026-02-11,Laptop,261.94,Chicago
+TXN_0679,2026-02-16,Headphones,701.82,New York
+TXN_0680,2026-03-05,Headphones,923.51,Houston
+TXN_0681,2026-02-24,Monitor,1477.22,Chicago
+TXN_0682,2026-02-17,Tablet,1318.61,Houston
+TXN_0683,2026-03-06,Smartphone,1159.04,Houston
+TXN_0684,2026-03-02,Headphones,714.42,Los Angeles
+TXN_0685,2026-03-07,Tablet,756.1,New York
+TXN_0686,2026-02-18,Monitor,872.94,New York
+TXN_0687,2026-02-25,Tablet,1311.69,Phoenix
+TXN_0688,2026-03-04,Monitor,1352.45,Chicago
+TXN_0689,2026-02-11,Smartphone,186.28,Los Angeles
+TXN_0690,2026-03-03,Smartphone,899.35,Los Angeles
+TXN_0691,2026-02-21,Tablet,195.36,New York
+TXN_0692,2026-02-17,Monitor,484.74,Chicago
+TXN_0693,2026-03-05,Monitor,469.76,New York
+TXN_0694,2026-03-02,Smartphone,915.24,Chicago
+TXN_0695,2026-02-18,Smartphone,153.94,Chicago
+TXN_0696,2026-03-05,Smartphone,1081.39,Chicago
+TXN_0697,2026-02-11,Tablet,880.82,Los Angeles
+TXN_0698,2026-03-06,Smartphone,961.85,New York
+TXN_0699,2026-02-25,Headphones,608.2,Chicago
+TXN_0700,2026-03-11,Laptop,580.93,New York
+TXN_0701,2026-03-02,Monitor,322.71,New York
+TXN_0702,2026-02-25,Laptop,1255.72,Phoenix
+TXN_0703,2026-03-02,Headphones,277.84,New York
+TXN_0704,2026-02-23,Headphones,1315.26,Phoenix
+TXN_0705,2026-02-11,Tablet,300.62,Chicago
+TXN_0706,2026-03-06,Headphones,1177.1,Chicago
+TXN_0707,2026-03-08,Laptop,239.77,Los Angeles
+TXN_0708,2026-03-05,Laptop,1136.61,New York
+TXN_0709,2026-02-12,Laptop,1091.73,New York
+TXN_0710,2026-02-12,Smartphone,258.18,Phoenix
+TXN_0711,2026-03-10,Smartphone,1161.63,Los Angeles
+TXN_0712,2026-03-07,Laptop,398.53,Phoenix
+TXN_0713,2026-02-25,Laptop,998.23,Houston
+TXN_0714,2026-02-19,Monitor,1053.98,Los Angeles
+TXN_0715,2026-02-28,Smartphone,1185.81,Houston
+TXN_0716,2026-03-07,Smartphone,323.56,Los Angeles
+TXN_0717,2026-02-26,Headphones,572.11,Chicago
+TXN_0718,2026-03-11,Smartphone,315.65,Los Angeles
+TXN_0719,2026-02-24,Headphones,202.61,Phoenix
+TXN_0720,2026-03-04,Tablet,355.48,Chicago
+TXN_0721,2026-02-26,Tablet,273.22,Phoenix
+TXN_0722,2026-02-21,Monitor,1036.35,New York
+TXN_0723,2026-02-14,Headphones,485.7,Chicago
+TXN_0724,2026-02-15,Laptop,731.81,Phoenix
+TXN_0725,2026-02-14,Monitor,494.6,Los Angeles
+TXN_0726,2026-03-06,Headphones,1392.76,Chicago
+TXN_0727,2026-02-15,Tablet,972.92,Los Angeles
+TXN_0728,2026-02-22,Smartphone,407.6,New York
+TXN_0729,2026-02-11,Laptop,926.41,Phoenix
+TXN_0730,2026-03-03,Tablet,821.26,Houston
+TXN_0731,2026-02-21,Monitor,1041.52,Houston
+TXN_0732,2026-03-12,Tablet,751.74,Phoenix
+TXN_0733,2026-02-22,Monitor,807.8,Chicago
+TXN_0734,2026-03-05,Tablet,706.36,Los Angeles
+TXN_0735,2026-02-22,Monitor,1345.96,Phoenix
+TXN_0736,2026-03-11,Smartphone,1255.13,Phoenix
+TXN_0737,2026-02-22,Monitor,1325.93,Phoenix
+TXN_0738,2026-02-23,Monitor,256.71,Phoenix
+TXN_0739,2026-03-09,Monitor,433.84,Houston
+TXN_0740,2026-03-02,Laptop,807.19,New York
+TXN_0741,2026-02-13,Headphones,480.27,Houston
+TXN_0742,2026-03-01,Headphones,1264.97,Chicago
+TXN_0743,2026-02-19,Headphones,1052.91,New York
+TXN_0744,2026-02-26,Monitor,1089.95,Houston
+TXN_0745,2026-02-26,Laptop,124.42,Phoenix
+TXN_0746,2026-03-12,Tablet,602.71,New York
+TXN_0747,2026-02-19,Headphones,168.72,Phoenix
+TXN_0748,2026-03-02,Headphones,1337.17,Chicago
+TXN_0749,2026-03-01,Headphones,154.59,Chicago
+TXN_0750,2026-03-04,Monitor,1031.22,New York
+TXN_0751,2026-02-18,Tablet,68.44,Chicago
+TXN_0752,2026-02-12,Laptop,1225.21,New York
+TXN_0753,2026-03-12,Headphones,538.82,Los Angeles
+TXN_0754,2026-02-28,Smartphone,1356.93,Houston
+TXN_0755,2026-03-06,Monitor,641.73,Phoenix
+TXN_0756,2026-02-16,Laptop,1207.3,Houston
+TXN_0757,2026-02-13,Smartphone,464.46,Chicago
+TXN_0758,2026-02-19,Tablet,985.04,Los Angeles
+TXN_0759,2026-02-12,Monitor,238.31,Chicago
+TXN_0760,2026-03-05,Headphones,555.04,Phoenix
+TXN_0761,2026-03-12,Laptop,386.9,Phoenix
+TXN_0762,2026-02-23,Headphones,1413.29,Chicago
+TXN_0763,2026-02-14,Tablet,154.7,Phoenix
+TXN_0764,2026-02-15,Monitor,1393.92,Los Angeles
+TXN_0765,2026-02-16,Headphones,875.51,Houston
+TXN_0766,2026-02-24,Monitor,565.16,Houston
+TXN_0767,2026-02-22,Monitor,234.63,Chicago
+TXN_0768,2026-03-03,Monitor,701.33,New York
+TXN_0769,2026-02-21,Smartphone,336.25,Phoenix
+TXN_0770,2026-02-17,Monitor,977.07,New York
+TXN_0771,2026-03-06,Tablet,750.3,Los Angeles
+TXN_0772,2026-02-23,Laptop,990.54,New York
+TXN_0773,2026-03-04,Headphones,922.74,Chicago
+TXN_0774,2026-02-18,Headphones,815.01,Los Angeles
+TXN_0775,2026-02-26,Laptop,476.77,New York
+TXN_0776,2026-02-18,Smartphone,1460.0,Phoenix
+TXN_0777,2026-03-01,Tablet,466.21,Los Angeles
+TXN_0778,2026-03-07,Headphones,292.09,Houston
+TXN_0779,2026-02-25,Monitor,781.73,Chicago
+TXN_0780,2026-03-05,Monitor,957.79,Houston
+TXN_0781,2026-02-27,Smartphone,1306.05,Los Angeles
+TXN_0782,2026-03-08,Tablet,1388.94,Los Angeles
+TXN_0783,2026-02-27,Smartphone,978.6,Phoenix
+TXN_0784,2026-02-25,Monitor,911.34,Los Angeles
+TXN_0785,2026-02-27,Tablet,1386.65,Los Angeles
+TXN_0786,2026-02-17,Tablet,281.41,New York
+TXN_0787,2026-03-05,Smartphone,515.02,New York
+TXN_0788,2026-02-22,Smartphone,1256.37,Phoenix
+TXN_0789,2026-03-04,Smartphone,206.23,Los Angeles
+TXN_0790,2026-03-04,Monitor,66.09,Chicago
+TXN_0791,2026-03-01,Headphones,916.55,New York
+TXN_0792,2026-03-08,Smartphone,274.14,Houston
+TXN_0793,2026-02-15,Headphones,106.56,Houston
+TXN_0794,2026-02-15,Tablet,231.77,Chicago
+TXN_0795,2026-03-03,Smartphone,1409.48,Los Angeles
+TXN_0796,2026-02-28,Tablet,936.29,Chicago
+TXN_0797,2026-02-20,Headphones,480.88,Los Angeles
+TXN_0798,2026-02-16,Smartphone,1237.39,Chicago
+TXN_0799,2026-02-28,Smartphone,108.28,Chicago
+TXN_0800,2026-02-11,Tablet,881.65,Houston
+TXN_0801,2026-02-20,Smartphone,1042.22,Phoenix
+TXN_0802,2026-03-09,Headphones,892.82,Los Angeles
+TXN_0803,2026-02-11,Headphones,225.1,Phoenix
+TXN_0804,2026-02-28,Tablet,532.37,New York
+TXN_0805,2026-03-08,Tablet,91.39,Los Angeles
+TXN_0806,2026-02-24,Headphones,1433.98,Los Angeles
+TXN_0807,2026-03-03,Tablet,549.81,New York
+TXN_0808,2026-02-15,Monitor,117.14,New York
+TXN_0809,2026-02-23,Laptop,701.99,New York
+TXN_0810,2026-02-26,Laptop,1229.45,Houston
+TXN_0811,2026-03-05,Monitor,386.71,Houston
+TXN_0812,2026-03-07,Monitor,809.97,Los Angeles
+TXN_0813,2026-03-02,Tablet,353.21,Houston
+TXN_0814,2026-02-10,Smartphone,706.18,Phoenix
+TXN_0815,2026-03-03,Headphones,521.31,Chicago
+TXN_0816,2026-02-15,Smartphone,235.3,Phoenix
+TXN_0817,2026-02-14,Tablet,236.4,Los Angeles
+TXN_0818,2026-03-08,Smartphone,374.24,New York
+TXN_0819,2026-02-14,Monitor,539.81,Chicago
+TXN_0820,2026-03-06,Tablet,637.16,New York
+TXN_0821,2026-02-18,Headphones,710.05,Los Angeles
+TXN_0822,2026-02-17,Monitor,312.42,New York
+TXN_0823,2026-03-03,Monitor,940.8,New York
+TXN_0824,2026-02-12,Tablet,763.47,Phoenix
+TXN_0825,2026-03-03,Smartphone,724.36,Houston
+TXN_0826,2026-02-19,Monitor,275.16,Los Angeles
+TXN_0827,2026-02-18,Headphones,1283.58,Chicago
+TXN_0828,2026-03-12,Monitor,1179.57,Los Angeles
+TXN_0829,2026-03-08,Smartphone,1236.05,Phoenix
+TXN_0830,2026-02-28,Laptop,1449.74,Phoenix
+TXN_0831,2026-02-12,Smartphone,1179.46,Chicago
+TXN_0832,2026-02-11,Tablet,1249.25,Los Angeles
+TXN_0833,2026-03-06,Laptop,865.87,Chicago
+TXN_0834,2026-03-12,Monitor,1474.03,Phoenix
+TXN_0835,2026-02-19,Smartphone,179.7,Houston
+TXN_0836,2026-02-27,Laptop,242.98,New York
+TXN_0837,2026-02-16,Monitor,391.89,Houston
+TXN_0838,2026-02-18,Headphones,141.35,Houston
+TXN_0839,2026-03-12,Tablet,349.23,Chicago
+TXN_0840,2026-03-04,Headphones,240.36,Houston
+TXN_0841,2026-03-12,Headphones,1280.76,Chicago
+TXN_0842,2026-02-21,Tablet,312.29,Houston
+TXN_0843,2026-03-02,Headphones,326.2,Phoenix
+TXN_0844,2026-02-27,Headphones,267.77,Los Angeles
+TXN_0845,2026-02-17,Headphones,815.22,New York
+TXN_0846,2026-03-04,Monitor,275.12,Phoenix
+TXN_0847,2026-03-06,Laptop,166.78,Los Angeles
+TXN_0848,2026-02-18,Smartphone,199.36,Houston
+TXN_0849,2026-02-22,Tablet,373.89,Phoenix
+TXN_0850,2026-03-01,Headphones,58.89,Phoenix
+TXN_0851,2026-02-27,Headphones,1188.58,Chicago
+TXN_0852,2026-02-14,Monitor,546.35,Houston
+TXN_0853,2026-03-11,Smartphone,355.22,New York
+TXN_0854,2026-02-20,Monitor,609.77,Chicago
+TXN_0855,2026-03-10,Laptop,396.42,Los Angeles
+TXN_0856,2026-03-04,Headphones,304.69,Chicago
+TXN_0857,2026-02-14,Monitor,1352.56,Houston
+TXN_0858,2026-02-24,Tablet,682.16,Los Angeles
+TXN_0859,2026-02-13,Laptop,1228.4,Chicago
+TXN_0860,2026-02-14,Tablet,1392.76,Chicago
+TXN_0861,2026-03-01,Headphones,1100.37,Phoenix
+TXN_0862,2026-02-28,Monitor,206.76,Houston
+TXN_0863,2026-03-12,Laptop,492.76,Houston
+TXN_0864,2026-02-24,Tablet,1208.25,New York
+TXN_0865,2026-03-05,Headphones,1240.47,Los Angeles
+TXN_0866,2026-02-11,Monitor,584.96,Phoenix
+TXN_0867,2026-03-02,Laptop,238.11,Chicago
+TXN_0868,2026-02-17,Smartphone,872.61,New York
+TXN_0869,2026-02-10,Smartphone,1211.46,Los Angeles
+TXN_0870,2026-02-22,Headphones,1288.89,Houston
+TXN_0871,2026-03-01,Monitor,419.57,Houston
+TXN_0872,2026-02-22,Smartphone,654.33,New York
+TXN_0873,2026-03-01,Tablet,443.83,Phoenix
+TXN_0874,2026-02-18,Smartphone,489.66,New York
+TXN_0875,2026-03-07,Laptop,465.72,Chicago
+TXN_0876,2026-03-06,Tablet,281.09,Los Angeles
+TXN_0877,2026-02-19,Tablet,622.04,New York
+TXN_0878,2026-03-04,Tablet,476.48,Los Angeles
+TXN_0879,2026-02-15,Monitor,501.95,New York
+TXN_0880,2026-02-25,Headphones,612.25,Phoenix
+TXN_0881,2026-03-06,Monitor,962.95,New York
+TXN_0882,2026-03-01,Tablet,1479.98,Phoenix
+TXN_0883,2026-03-04,Laptop,498.0,Phoenix
+TXN_0884,2026-02-27,Laptop,1025.7,Los Angeles
+TXN_0885,2026-02-10,Headphones,817.19,Phoenix
+TXN_0886,2026-03-05,Headphones,1122.92,Phoenix
+TXN_0887,2026-03-03,Smartphone,428.33,Houston
+TXN_0888,2026-03-09,Monitor,189.77,Houston
+TXN_0889,2026-02-27,Headphones,340.72,Los Angeles
+TXN_0890,2026-02-22,Smartphone,931.41,Phoenix
+TXN_0891,2026-03-04,Headphones,285.26,Chicago
+TXN_0892,2026-02-14,Headphones,1453.1,Houston
+TXN_0893,2026-03-06,Laptop,624.32,Houston
+TXN_0894,2026-03-07,Smartphone,533.62,Houston
+TXN_0895,2026-02-23,Monitor,317.5,New York
+TXN_0896,2026-03-05,Smartphone,1141.46,Houston
+TXN_0897,2026-03-10,Tablet,737.74,New York
+TXN_0898,2026-03-07,Smartphone,912.21,Phoenix
+TXN_0899,2026-03-11,Monitor,1436.98,Phoenix
+TXN_0900,2026-02-22,Laptop,139.33,Phoenix
+TXN_0901,2026-03-04,Smartphone,388.25,Los Angeles
+TXN_0902,2026-02-11,Headphones,1356.6,New York
+TXN_0903,2026-02-24,Smartphone,1287.6,Los Angeles
+TXN_0904,2026-02-17,Tablet,648.0,New York
+TXN_0905,2026-03-02,Laptop,579.08,Los Angeles
+TXN_0906,2026-03-01,Headphones,1422.58,New York
+TXN_0907,2026-02-13,Laptop,1127.62,New York
+TXN_0908,2026-03-10,Monitor,163.24,Los Angeles
+TXN_0909,2026-02-22,Monitor,834.01,New York
+TXN_0910,2026-02-10,Smartphone,141.33,Houston
+TXN_0911,2026-03-02,Tablet,1434.17,Houston
+TXN_0912,2026-02-25,Tablet,181.14,Chicago
+TXN_0913,2026-02-19,Headphones,229.28,Chicago
+TXN_0914,2026-03-04,Monitor,1288.52,Houston
+TXN_0915,2026-02-13,Smartphone,80.37,Chicago
+TXN_0916,2026-03-06,Tablet,1387.15,Chicago
+TXN_0917,2026-02-25,Laptop,767.59,Houston
+TXN_0918,2026-02-17,Laptop,131.85,Houston
+TXN_0919,2026-02-19,Laptop,1448.61,New York
+TXN_0920,2026-03-06,Smartphone,1198.77,Houston
+TXN_0921,2026-02-14,Headphones,1077.2,Los Angeles
+TXN_0922,2026-02-17,Smartphone,1351.55,Phoenix
+TXN_0923,2026-03-12,Monitor,880.22,Houston
+TXN_0924,2026-03-06,Monitor,1399.37,Los Angeles
+TXN_0925,2026-03-07,Smartphone,115.62,Los Angeles
+TXN_0926,2026-03-07,Monitor,192.14,Chicago
+TXN_0927,2026-03-08,Monitor,707.77,Los Angeles
+TXN_0928,2026-03-09,Monitor,292.18,Phoenix
+TXN_0929,2026-02-15,Headphones,1414.12,Los Angeles
+TXN_0930,2026-02-26,Tablet,941.55,Los Angeles
+TXN_0931,2026-03-07,Headphones,828.27,Houston
+TXN_0932,2026-02-22,Laptop,529.64,Houston
+TXN_0933,2026-02-16,Headphones,1128.18,Los Angeles
+TXN_0934,2026-03-02,Smartphone,329.44,Chicago
+TXN_0935,2026-03-10,Tablet,592.36,Phoenix
+TXN_0936,2026-02-23,Smartphone,922.92,Houston
+TXN_0937,2026-03-05,Laptop,477.18,Phoenix
+TXN_0938,2026-02-28,Monitor,268.63,Chicago
+TXN_0939,2026-02-24,Headphones,977.22,Los Angeles
+TXN_0940,2026-02-26,Tablet,1283.5,Los Angeles
+TXN_0941,2026-02-10,Tablet,1353.9,New York
+TXN_0942,2026-02-14,Monitor,783.11,Phoenix
+TXN_0943,2026-03-11,Tablet,1025.55,Chicago
+TXN_0944,2026-02-27,Smartphone,1086.59,Chicago
+TXN_0945,2026-03-02,Laptop,196.92,New York
+TXN_0946,2026-03-10,Smartphone,1498.37,Houston
+TXN_0947,2026-03-02,Tablet,727.44,Phoenix
+TXN_0948,2026-03-02,Laptop,1378.55,Phoenix
+TXN_0949,2026-02-26,Smartphone,1410.29,Los Angeles
+TXN_0950,2026-03-03,Smartphone,1134.0,New York
+TXN_0951,2026-03-01,Headphones,766.9,Houston
+TXN_0952,2026-02-19,Headphones,877.4,Houston
+TXN_0953,2026-02-10,Laptop,266.59,Houston
+TXN_0954,2026-03-02,Headphones,1029.26,Chicago
+TXN_0955,2026-02-20,Laptop,1138.59,Phoenix
+TXN_0956,2026-02-12,Headphones,1338.82,Phoenix
+TXN_0957,2026-02-18,Headphones,1188.77,Chicago
+TXN_0958,2026-02-11,Smartphone,949.82,Los Angeles
+TXN_0959,2026-02-18,Monitor,1258.21,Chicago
+TXN_0960,2026-02-23,Headphones,634.54,Los Angeles
+TXN_0961,2026-02-13,Headphones,1424.75,New York
+TXN_0962,2026-02-17,Headphones,1144.95,Phoenix
+TXN_0963,2026-02-21,Laptop,1181.4,Los Angeles
+TXN_0964,2026-03-11,Monitor,823.29,Chicago
+TXN_0965,2026-03-11,Monitor,58.27,New York
+TXN_0966,2026-02-23,Headphones,1455.9,Chicago
+TXN_0967,2026-03-06,Laptop,1065.73,Chicago
+TXN_0968,2026-03-08,Headphones,1238.74,New York
+TXN_0969,2026-02-13,Headphones,113.26,Houston
+TXN_0970,2026-02-16,Tablet,619.5,Los Angeles
+TXN_0971,2026-03-08,Headphones,950.87,Los Angeles
+TXN_0972,2026-02-26,Monitor,166.92,New York
+TXN_0973,2026-02-16,Smartphone,1413.15,Phoenix
+TXN_0974,2026-03-07,Smartphone,198.93,Los Angeles
+TXN_0975,2026-03-09,Headphones,575.36,Los Angeles
+TXN_0976,2026-02-11,Laptop,1126.0,Los Angeles
+TXN_0977,2026-02-17,Smartphone,1304.02,New York
+TXN_0978,2026-02-17,Monitor,730.61,Houston
+TXN_0979,2026-02-25,Tablet,293.98,Chicago
+TXN_0980,2026-03-05,Headphones,905.41,Phoenix
+TXN_0981,2026-03-09,Headphones,676.39,Chicago
+TXN_0982,2026-03-04,Laptop,1002.64,New York
+TXN_0983,2026-03-12,Headphones,799.09,Chicago
+TXN_0984,2026-02-27,Monitor,1390.47,Los Angeles
+TXN_0985,2026-02-26,Headphones,609.4,Phoenix
+TXN_0986,2026-03-09,Smartphone,1082.23,New York
+TXN_0987,2026-03-12,Headphones,114.35,Phoenix
+TXN_0988,2026-02-22,Tablet,105.06,Houston
+TXN_0989,2026-02-13,Laptop,1454.46,Los Angeles
+TXN_0990,2026-02-27,Laptop,894.32,Houston
+TXN_0991,2026-02-18,Tablet,153.84,Los Angeles
+TXN_0992,2026-03-05,Monitor,532.17,Houston
+TXN_0993,2026-03-09,Tablet,957.59,Los Angeles
+TXN_0994,2026-03-10,Headphones,606.96,Houston
+TXN_0995,2026-02-15,Monitor,447.24,Chicago
+TXN_0996,2026-02-17,Headphones,1283.33,New York
+TXN_0997,2026-02-13,Monitor,401.55,Chicago
+TXN_0998,2026-03-04,Smartphone,1026.45,Phoenix
+TXN_0999,2026-02-14,Laptop,1345.83,Chicago
